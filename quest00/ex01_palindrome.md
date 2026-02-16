@@ -17,21 +17,23 @@
    2.  # Implement your solution in Python.
 
 def check_palindrome(string):
-
+    # Store the original string
     original = string
 
-
+    # Reverse the string using slicing
     reversed_string = original[::-1]
 
+    # Compare the original and reversed strings
     if original == reversed_string:
-        
         print("The value entered is a palindrome.")
     else:
         print("The value entered is not a palindrome.")
 
+# Prompt the user for input
 user_input = input("Enter a word or number: ")
-check_palindrome(user_input)
 
+# Call the function with the user input
+check_palindrome(user_input)
 
 
 step 2.Use AI to learn
