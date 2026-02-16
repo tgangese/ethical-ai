@@ -5,6 +5,8 @@
 
    1. # Write pseudocode for a function that checks if a string is a palindrome.
 
+  # pseudocode in a narrative form
+
    Palindrome Check, Imagine someone gives you a word, like madam, or a number, like 121. 
    Keep the original safe. Write it down exactly as it was given. Make a backwards version.
     Read the word or number from the end back to the beginning. For madam, reading backwards gives madam.
@@ -13,8 +15,26 @@
      If they are different, then it’s not a palindrome. Say the result. 
      Example: madam “The value entered is a palindrome.” Example: hello “The value entered is not a palindrome.” 
 
+# Formal, structured, and easy to implement in any programming language.
+   FUNCTION check_palindrome(string)
+    SET original = string
+    SET reversed_string = reverse(original)
+
+    IF original = reversed_string THEN
+        PRINT "The value entered is a palindrome."
+    ELSE
+        PRINT "The value entered is not a palindrome."
+    ENDIF
+END FUNCTION
+
+START
+    PROMPT user to "Enter a word or number"
+    READ user_input
+    CALL check_palindrome(user_input)
+END
+
       
-   2.  # Implement your solution in Python.
+ 2.  # Implement your solution in Python.
 
 def check_palindrome(string):
     # Store the original string
@@ -117,6 +137,13 @@ step 2.Use AI to learn
 
        
  # Could you now write similar functions (e.g., reverse a string) without help?
-      yes, i can write similer function but not to perfection.
+      yes, i can write similer function, but still use AI for deeper understanding
 
 
+def reverse_string(string):
+    reversed_str = string[::-1]   # slicing trick
+    return reversed_str
+
+user_input = input("Enter a word: ")
+result = reverse_string(user_input)
+print("Reversed string is:", result)
