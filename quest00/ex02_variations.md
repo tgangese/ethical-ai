@@ -13,10 +13,8 @@ def check_palindrome(string):
 user_input = input("Enter a string or number: ")
 check_palindrome(user_input)
 
-
-
 # AI result after my modification
-  
+  ``` python
   def check_palindrome(string):
 # Normalize: remove spaces and convert to lowercase
     string = string.replace(" ", "").lower()
@@ -53,3 +51,9 @@ check_palindrome(user_input)
    It should be normalize first, then reverse.
      
      
+
+
+
+
+
+  
